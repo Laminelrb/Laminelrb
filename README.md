@@ -1,8 +1,8 @@
 <h1 align="center">Hello 👋 I'm Lamine Larbi</h1>
 
 <p align="center">
-  <strong>Full-Stack Software Engineer</strong> focused on TypeScript, React, and Node.js.<br />
-  I build secure, high-performance enterprise web applications with clean architecture and modern UI.
+  <strong>Full-Stack Software Engineer</strong> focused on TypeScript, React, Node.js, and Laravel.<br />
+  I build fast, secure, and scalable web and mobile applications with clean architecture and modern UI — open to freelance projects & collaborations.
 </p>
 
 <p align="center">
@@ -19,11 +19,22 @@
     <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite" alt="Frontend skills" />
   </a>
 </p>
+<p>
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
+</p>
+
+#### Mobile
+<p>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo_Go-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Go" />
+</p>
 
 #### Backend
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,prisma" alt="Backend skills" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,php,laravel,c" alt="Backend skills" />
   </a>
 </p>
 
@@ -33,6 +44,7 @@
     <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
   </a>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" alt="SQL Server" title="SQL Server" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle DB" title="Oracle DB" />
 </p>
 
 #### Tools
