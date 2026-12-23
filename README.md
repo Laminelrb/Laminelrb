@@ -34,6 +34,9 @@
     <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,php,laravel,c" alt="Backend skills" />
   </a>
 </p>
+<p>
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io" />
+</p>
 
 ### Databases
 <p>
