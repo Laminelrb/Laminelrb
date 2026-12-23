@@ -57,10 +57,10 @@
 ## Connect with me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TON-PSEUDO-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/lamine-larbi-b46135388/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:TON-EMAIL@exemple.com">
+  <a href="mailto:larbilamine77@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
