@@ -26,6 +26,7 @@
 <p>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Expo_Go-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Go" />
+  <img src="https://img.shields.io/badge/WatermelonDB-44B78B?style=for-the-badge" alt="WatermelonDB" />
 </p>
 
 ### Backend
@@ -36,6 +37,7 @@
 </p>
 <p>
   <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP (Apache)" />
 </p>
 
 ### Databases
@@ -47,10 +49,10 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle DB" title="Oracle DB" />
 </p>
 
-### Tools
+### DevOps & Tools
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Tools" />
+    <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman" alt="DevOps and Tools" />
   </a>
 </p>
 
