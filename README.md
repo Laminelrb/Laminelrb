@@ -1,19 +1,16 @@
 <h1 align="center">Hello 👋 I'm Lamine Larbi</h1>
 
-<p align="center">
-  <strong>Full-Stack Software Engineer</strong> focused on TypeScript, React, Node.js, and Laravel.<br />
-  I build fast, secure, and scalable web and mobile applications with clean architecture and modern UI — open to freelance projects & collaborations.
-</p>
+<h4 align="center">
+  Full-Stack Software Engineer focused on web and mobile development (TypeScript, React, Node.js, Laravel). I create applications that stand out with seamless performance, security, and modern design — open to freelance projects & collaborations.
+</h4>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Laminelrb&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
----
+## Skills 👨‍💻
 
-### Skills 👨‍💻
-
-#### Frontend
+### Frontend
 <p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite" alt="Frontend skills" />
@@ -25,20 +22,20 @@
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
 </p>
 
-#### Mobile
+### Mobile
 <p>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Expo_Go-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Go" />
 </p>
 
-#### Backend
+### Backend
 <p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,php,laravel,c" alt="Backend skills" />
   </a>
 </p>
 
-#### Databases
+### Databases
 <p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
@@ -47,16 +44,14 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle DB" title="Oracle DB" />
 </p>
 
-#### Tools
+### Tools
 <p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Tools" />
   </a>
 </p>
 
----
-
-### Connect with me
+## Connect with me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/TON-PSEUDO-LINKEDIN" target="_blank">
