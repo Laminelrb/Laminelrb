@@ -50,7 +50,7 @@
   </a>
 </p>
 
-## Connect with me
+<h2 align="center">Connect with me</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lamine-larbi-b46135388/" target="_blank">
